@@ -1,4 +1,3 @@
-
 import 'package:bmi_calculator/helper/constants.dart';
 import 'package:bmi_calculator/logic/bmi_brain.dart';
 import 'package:bmi_calculator/widgets/calc_button.dart';
@@ -7,12 +6,8 @@ import 'package:bmi_calculator/widgets/custom_icon_button.dart';
 import 'package:bmi_calculator/widgets/gender_box_contnet.dart';
 import 'package:flutter/material.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
-
 import 'result.dart';
-
-
 enum Gender { male, female }
-
 class Home extends StatefulWidget {
   Home({super.key});
 
@@ -222,14 +217,3 @@ class _HomeState extends State<Home> {
     );
   }
 }
-
-/*
-result 
-bmi >> equation
-advice
-
-Brain
-/////
-2 points Saja
-2 points Ahmed
-*/
