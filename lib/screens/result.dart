@@ -1,4 +1,3 @@
-// ignore_for_file: public_member_api_docs, sort_constructors_first
 import 'package:bmi_calculator/widgets/calc_button.dart';
 import 'package:bmi_calculator/widgets/custom_card.dart';
 import 'package:flutter/material.dart';
@@ -66,8 +65,3 @@ class ResultScreen extends StatelessWidget {
     );
   }
 }
-/*
-2 points 
-1 points
-
-*/
