@@ -1,17 +1,77 @@
-# bmi_calculator
+# 🧮 BMI Calculator
 
-A new Flutter project.
+A simple and clean Flutter application that calculates the **Body Mass Index (BMI)** based on the user’s height and weight. The app provides the BMI value along with a clear interpretation of the user’s health category.
 
-## Getting Started
 
-This project is a starting point for a Flutter application.
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 📌 About the App
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-+ ![screenShout](images/image.png)
+The **BMI Calculator** helps users understand their body weight category using the BMI formula. After entering height and weight, the app instantly displays:
+
+- BMI Value  
+- Health Category (Underweight, Normal, Overweight, Obese)
+
+---
+
+## 🚀 Features
+
+- User-friendly and clean UI  
+- Real-time BMI calculation  
+- Accurate health interpretation  
+- Lightweight and easy to customize  
+- Beginner-friendly Flutter project  
+
+---
+
+## 🧠 BMI Formula
+
+BMI is calculated using:
+
+BMI = weight (kg) ÷ (height (m) × height (m))
+
+### Example:
+
+Weight = 70 kg  
+Height = 1.75 m
+
+
+---
+
+## 📊 BMI Categories
+
+| BMI Range        | Category       |
+|------------------|----------------|
+| Less than 18.5   | Underweight    |
+| 18.5 – 24.9      | Normal weight  |
+| 25 – 29.9        | Overweight     |
+| 30 and above     | Obese          |
+
+---
+
+## 📸 Screenshot
+
+<div align="center">
+  <img src="images/bmi_calc.png" width="1000" />
+</div>
+
+---
+
+## 🛠️ Technologies Used
+
+- Flutter  
+- Dart  
+- Material Design  
+
+---
+👨‍💻 Developer
+
+Balsam serhan || Flutter Developer
+
+GitHub: https://github.com/balsamsrhan
+
+LinkedIn: https://www.linkedin.com/in/balsam-serhan/
+
+Email: serhanbalsam54@gmail.com
+
